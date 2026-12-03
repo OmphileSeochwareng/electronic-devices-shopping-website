@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	
+	<title>Simple Shopping Cart</title>
+	
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+	<header>
+		<h1>My Products Store</h1>
+		<p id="welcomeMessage"></p>
+		
+		<label for="fontSelect">Choose Font:</label>
+		<select id="fontSelect">
+			<option value="Arial">Arial</option>
+			<option value="Times New Roman">Times New Roman</option>
+			<option value="Verdana">Verdana</option>
+			<option value="Georgia">Georgia</option>
+		</select>
+		
+		<p id="cacheMessage"></p>
+	</header>
+	
+	<main>
+	
+		<!-- Product Catalog -->
+		<section id="products">
+			<h2>Product Catalog</h2>
+			
+			<div class="product">
+				<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNa4aN9_zUvljDNvL3Y0i4-g48B7I85fOJxfMZ2eE8iA&s=10" alt="Smartphone"> 
+				<h3>Smartphone</h3>
+				<p>Price: R8,000</p>
+				<button onclick="addToCart('Smartphone', 8000)">
+					Add to Cart
+				</button>
+			</div>
+			
+			<div class="product">
+				<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlJzc5JO6GGH3VLD7HglnsYu08tzVIe4UgOegG2z-66g&s=10" alt="Headphones">
+				<h3>Headphones</h3>
+				<p>Price: R1,500</p>
+				<button onclick="addToCart('Headphones', 1500)">
+					Add to Cart
+				</button>
+				
+			</div>
+			
+			<div class="product">
+				<img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcS3co8TcTJihwdY8zEk7dt7tSLs2JMoIZxOB_dnZ1joUC1o1EtHVAtD9jCvEsE-bFFe_43uUDBoCXHkvtS1VFKxUrnHXl-Jt8XwpHmO5q48KLDnGVaheBD3RAi1KVaLV_uG9pSgQw&usqp=CAc"
+				alt="Headphones">
+				<h3>Headphones</h3>
+				<p>Price: R1,500</p>
+				<button onclick="addToCart('Headphones',1500)">
+					Add to Cart
+				</button>
+			</div>
+			
+			<div class="product">
+				<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQE1R6iE59AkjMkM3qLZPGYLR1sACOZ45V8e3y8lVGvc6N4LfKItbsS0Z9RTLpxbDmZyKKHsgQdV38pF6Q1RwpX3zX-Pg4zOe4WUxnQrFuD7IsDgf1fg42FF58gHJaGvBu3EzSxIUnA&usqp=CAc"
+				alt="Smart Watch">
+				<h3>Smart Watch</h3>
+				<p>Price: R2,500</p>
+				<button onclick="addToCart('Smart Watch',2500)">
+					Add to Cart
+				</button>
+			</div>
+			
+		</section>
+		
+		<!-- Shopping Cart -->
+		<section id="cart">
+		<h2>Shopping Cart</h2>
+		
+		<div id="cartItems">
+			<p>Your cart is empty.</p>
+			</div>
+			
+			<h3>
+				Total: R<span id="totalPrice">0</span>
+			</h3>
+			
+			<button id="clearCartButton"
+			onclick="clearCart()">
+				Clear Cart
+			</button>
+		</section>
+		
+		<!-- User Preferences -->
+		<section id="preferences">
+			<h2>User Preferences</h2>
+			
+			<label for="username">Username:</label>
+			<input type="text"
+		id="username" placeholder="Enter your name">
+			
+			<button onclick="loginUser()">Login</button>
+			
+			<br><br>
+			
+			<label for="currency">Currency:</label>
+			<select id="currency">
+				<option value="R">South African Rand (R)</option>
+				<option value="$">US Dollar ($)</option>
+				<option value="€">Euro (€)</option>
+			</select>
+			
+			<button onclick="savePreferences()">
+				SavePreferences
+			</button>
+			
+			<button onclick="resetPreferences()">
+				Reset Preferences
+			</button>
+		</section>
+		
+	</main>
+	
+	<script src="script.js"></script>
+	
+</body>
+</html>
+			
+		
+		
